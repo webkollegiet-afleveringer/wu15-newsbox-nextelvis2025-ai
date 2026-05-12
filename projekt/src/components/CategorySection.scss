@@ -1,0 +1,148 @@
+﻿.category {
+  border-top: 1px solid #ddd;
+
+  .category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background: #f5f5f5;
+    cursor: pointer;
+  }
+
+  .category-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .category-logo,
+  .logoimg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .category-header h2 {
+    font-size: 18px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: #333;
+  }
+
+  .arrow {
+    font-size: 20px;
+    color: #666;
+    transition: transform 0.2s ease;
+  }
+
+  .arrow.open {
+    transform: rotate(180deg);
+  }
+
+  .article-list {
+    background: white;
+  }
+
+  .article-card {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    border-top: 1px solid #eee;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    background: white;
+  }
+
+  .image-placeholder {
+    width: 70px;
+    height: 70px;
+    background: #ddd;
+    border-radius: 12px;
+    flex-shrink: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .article-content h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+  }
+
+  .article-content p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: #666;
+  }
+
+  .empty {
+    padding: 16px;
+    color: #888;
+  }
+
+  .save-bg {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 120px;
+    background: #4a7c1f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+  }
+
+  body.dark & {
+    border-top-color: #333;
+
+    .category-header {
+      background: #191919;
+    }
+
+    .category-header h2 {
+      color: #e5e5e5;
+    }
+
+    .arrow {
+      color: #aaa;
+    }
+
+    .article-list {
+      background: #161616;
+    }
+
+    .article-card {
+      background: #1f1f1f;
+      border-top: 1px solid #333;
+    }
+
+    .image-placeholder {
+      background: #2a2a2a;
+    }
+
+    .article-content h3 {
+      color: #f7f7f7;
+    }
+
+    .article-content p {
+      color: #ccc;
+    }
+
+    .empty {
+      color: #aaa;
+    }
+  }
+}
