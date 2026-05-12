@@ -1,0 +1,48 @@
+.home {
+  .home-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .home-header img {
+    width: 40px;
+  }
+
+  .home-header h1 {
+    font-size: 28px;
+    font-weight: 600;
+  }
+
+  .search-bar {
+    padding: 16px;
+  }
+
+  .search-bar input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: none;
+    background: #eee;
+    font-size: 16px;
+    color: #111;
+  }
+
+  .error {
+    color: #e74c3c;
+  }
+
+  body.dark & {
+    .home-header h1 {
+      color: #e5e5e5;
+    }
+
+    .search-bar input {
+      background: #252525;
+      color: #f0f0f0;
+      border: 1px solid #444;
+    }
+  }
+}

@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: system-ui;
+}
+
+.home {
+  padding-bottom: 80px;
+}
+
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  border-top: 1px solid #ddd;
+}
+
+.card {
+  padding: 16px;
+}
+
+.swipe-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.save-action {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  background: green;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+/* Dark mode */
+.dark {
+  background: #111;
+  color: white;
+}
